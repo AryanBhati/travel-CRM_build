@@ -1,0 +1,11 @@
+{
+  "name": "crm-portal-task-management-client",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node ../../../scripts/portal-client.mjs dev task-management",
+    "build": "node ../../../scripts/portal-client.mjs build task-management",
+    "lint": "node ../../../scripts/portal-client.mjs lint task-management",
+    "preview": "node ../../../scripts/portal-client.mjs preview task-management"
+  }
+}

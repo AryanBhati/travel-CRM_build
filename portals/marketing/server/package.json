@@ -1,0 +1,10 @@
+{
+  "name": "crm-portal-marketing-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "PORT=4102 PORTAL_KEY=marketing PORTAL_NAME='Marketing Portal' PORTAL_SECTIONS='Marketing' node --watch src/index.js",
+    "start": "PORT=4102 PORTAL_KEY=marketing PORTAL_NAME='Marketing Portal' PORTAL_SECTIONS='Marketing' node src/index.js"
+  }
+}

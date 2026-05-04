@@ -1,0 +1,11 @@
+{
+  "name": "crm-portal-operations-client",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node ../../../scripts/portal-client.mjs dev operations",
+    "build": "node ../../../scripts/portal-client.mjs build operations",
+    "lint": "node ../../../scripts/portal-client.mjs lint operations",
+    "preview": "node ../../../scripts/portal-client.mjs preview operations"
+  }
+}

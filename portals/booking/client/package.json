@@ -1,0 +1,11 @@
+{
+  "name": "crm-portal-booking-client",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node ../../../scripts/portal-client.mjs dev booking",
+    "build": "node ../../../scripts/portal-client.mjs build booking",
+    "lint": "node ../../../scripts/portal-client.mjs lint booking",
+    "preview": "node ../../../scripts/portal-client.mjs preview booking"
+  }
+}

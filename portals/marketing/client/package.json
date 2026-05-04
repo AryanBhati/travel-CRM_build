@@ -1,0 +1,11 @@
+{
+  "name": "crm-portal-marketing-client",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node ../../../scripts/portal-client.mjs dev marketing",
+    "build": "node ../../../scripts/portal-client.mjs build marketing",
+    "lint": "node ../../../scripts/portal-client.mjs lint marketing",
+    "preview": "node ../../../scripts/portal-client.mjs preview marketing"
+  }
+}

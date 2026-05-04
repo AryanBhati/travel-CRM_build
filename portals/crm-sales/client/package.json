@@ -1,0 +1,11 @@
+{
+  "name": "crm-portal-crm-sales-client",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node ../../../scripts/portal-client.mjs dev crm-sales",
+    "build": "node ../../../scripts/portal-client.mjs build crm-sales",
+    "lint": "node ../../../scripts/portal-client.mjs lint crm-sales",
+    "preview": "node ../../../scripts/portal-client.mjs preview crm-sales"
+  }
+}

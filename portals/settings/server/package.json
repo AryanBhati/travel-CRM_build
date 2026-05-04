@@ -1,0 +1,10 @@
+{
+  "name": "crm-portal-settings-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "PORT=4110 PORTAL_KEY=settings PORTAL_NAME='Settings Portal' PORTAL_SECTIONS='Settings' node --watch src/index.js",
+    "start": "PORT=4110 PORTAL_KEY=settings PORTAL_NAME='Settings Portal' PORTAL_SECTIONS='Settings' node src/index.js"
+  }
+}

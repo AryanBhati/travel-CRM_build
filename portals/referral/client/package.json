@@ -1,0 +1,11 @@
+{
+  "name": "crm-portal-referral-client",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node ../../../scripts/portal-client.mjs dev referral",
+    "build": "node ../../../scripts/portal-client.mjs build referral",
+    "lint": "node ../../../scripts/portal-client.mjs lint referral",
+    "preview": "node ../../../scripts/portal-client.mjs preview referral"
+  }
+}

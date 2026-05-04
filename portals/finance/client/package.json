@@ -1,0 +1,11 @@
+{
+  "name": "crm-portal-finance-client",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node ../../../scripts/portal-client.mjs dev finance",
+    "build": "node ../../../scripts/portal-client.mjs build finance",
+    "lint": "node ../../../scripts/portal-client.mjs lint finance",
+    "preview": "node ../../../scripts/portal-client.mjs preview finance"
+  }
+}

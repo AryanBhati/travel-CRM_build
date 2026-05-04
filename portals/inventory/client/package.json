@@ -1,0 +1,11 @@
+{
+  "name": "crm-portal-inventory-client",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node ../../../scripts/portal-client.mjs dev inventory",
+    "build": "node ../../../scripts/portal-client.mjs build inventory",
+    "lint": "node ../../../scripts/portal-client.mjs lint inventory",
+    "preview": "node ../../../scripts/portal-client.mjs preview inventory"
+  }
+}

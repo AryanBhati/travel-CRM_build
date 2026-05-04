@@ -1,0 +1,10 @@
+{
+  "name": "crm-portal-staff-management-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "PORT=4109 PORTAL_KEY=staff-management PORTAL_NAME='Staff Management Portal' PORTAL_SECTIONS='Staff Management' node --watch src/index.js",
+    "start": "PORT=4109 PORTAL_KEY=staff-management PORTAL_NAME='Staff Management Portal' PORTAL_SECTIONS='Staff Management' node src/index.js"
+  }
+}

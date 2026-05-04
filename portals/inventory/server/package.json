@@ -1,0 +1,10 @@
+{
+  "name": "crm-portal-inventory-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "PORT=4105 PORTAL_KEY=inventory PORTAL_NAME='Inventory Portal' PORTAL_SECTIONS='Inventory' node --watch src/index.js",
+    "start": "PORT=4105 PORTAL_KEY=inventory PORTAL_NAME='Inventory Portal' PORTAL_SECTIONS='Inventory' node src/index.js"
+  }
+}

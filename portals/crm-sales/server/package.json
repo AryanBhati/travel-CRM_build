@@ -1,0 +1,10 @@
+{
+  "name": "crm-portal-crm-sales-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "PORT=4101 PORTAL_KEY=crm-sales PORTAL_NAME='CRM / Sales Portal' PORTAL_SECTIONS='CRM / Sales' node --watch src/index.js",
+    "start": "PORT=4101 PORTAL_KEY=crm-sales PORTAL_NAME='CRM / Sales Portal' PORTAL_SECTIONS='CRM / Sales' node src/index.js"
+  }
+}

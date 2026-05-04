@@ -1,0 +1,10 @@
+{
+  "name": "crm-portal-finance-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "PORT=4108 PORTAL_KEY=finance PORTAL_NAME='Finance Portal' PORTAL_SECTIONS='Finance' node --watch src/index.js",
+    "start": "PORT=4108 PORTAL_KEY=finance PORTAL_NAME='Finance Portal' PORTAL_SECTIONS='Finance' node src/index.js"
+  }
+}

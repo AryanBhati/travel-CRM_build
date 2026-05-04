@@ -1,0 +1,10 @@
+{
+  "name": "crm-portal-dashboard-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "PORT=4100 PORTAL_KEY=dashboard PORTAL_NAME='Dashboard Portal' PORTAL_SECTIONS='CRM / Sales,Marketing,Operations,Task Management,Inventory,Reports,Booking,Finance,Staff Management,Settings,Referral' node --watch src/index.js",
+    "start": "PORT=4100 PORTAL_KEY=dashboard PORTAL_NAME='Dashboard Portal' PORTAL_SECTIONS='CRM / Sales,Marketing,Operations,Task Management,Inventory,Reports,Booking,Finance,Staff Management,Settings,Referral' node src/index.js"
+  }
+}

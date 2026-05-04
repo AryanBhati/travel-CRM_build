@@ -1,0 +1,10 @@
+{
+  "name": "crm-portal-referral-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "PORT=4111 PORTAL_KEY=referral PORTAL_NAME='Referral Portal' PORTAL_SECTIONS='Referral' node --watch src/index.js",
+    "start": "PORT=4111 PORTAL_KEY=referral PORTAL_NAME='Referral Portal' PORTAL_SECTIONS='Referral' node src/index.js"
+  }
+}

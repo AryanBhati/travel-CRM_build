@@ -1,0 +1,22 @@
+{
+  "name": "crm-portal",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm run dev:client",
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "dev:full": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "portals:list": "node scripts/portal-runner.mjs list",
+    "dev:portal:client": "node scripts/portal-runner.mjs client",
+    "dev:portal:server": "node scripts/portal-runner.mjs server",
+    "dev:portal:full": "node scripts/portal-runner.mjs full",
+    "build": "npm --prefix client run build",
+    "lint": "npm --prefix client run lint",
+    "server:start": "npm --prefix server run start",
+    "server:build": "npm --prefix server run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

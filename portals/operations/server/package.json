@@ -1,0 +1,10 @@
+{
+  "name": "crm-portal-operations-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "PORT=4103 PORTAL_KEY=operations PORTAL_NAME='Operations Portal' PORTAL_SECTIONS='Operations' node --watch src/index.js",
+    "start": "PORT=4103 PORTAL_KEY=operations PORTAL_NAME='Operations Portal' PORTAL_SECTIONS='Operations' node src/index.js"
+  }
+}

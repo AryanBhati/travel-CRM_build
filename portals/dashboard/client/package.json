@@ -1,0 +1,11 @@
+{
+  "name": "crm-portal-dashboard-client",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node ../../../scripts/portal-client.mjs dev dashboard",
+    "build": "node ../../../scripts/portal-client.mjs build dashboard",
+    "lint": "node ../../../scripts/portal-client.mjs lint dashboard",
+    "preview": "node ../../../scripts/portal-client.mjs preview dashboard"
+  }
+}

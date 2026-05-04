@@ -1,0 +1,11 @@
+{
+  "name": "crm-portal-reports-client",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node ../../../scripts/portal-client.mjs dev reports",
+    "build": "node ../../../scripts/portal-client.mjs build reports",
+    "lint": "node ../../../scripts/portal-client.mjs lint reports",
+    "preview": "node ../../../scripts/portal-client.mjs preview reports"
+  }
+}

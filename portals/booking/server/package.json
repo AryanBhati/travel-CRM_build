@@ -1,0 +1,10 @@
+{
+  "name": "crm-portal-booking-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "PORT=4107 PORTAL_KEY=booking PORTAL_NAME='Booking Portal' PORTAL_SECTIONS='Booking' node --watch src/index.js",
+    "start": "PORT=4107 PORTAL_KEY=booking PORTAL_NAME='Booking Portal' PORTAL_SECTIONS='Booking' node src/index.js"
+  }
+}

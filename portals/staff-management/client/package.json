@@ -1,0 +1,11 @@
+{
+  "name": "crm-portal-staff-management-client",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node ../../../scripts/portal-client.mjs dev staff-management",
+    "build": "node ../../../scripts/portal-client.mjs build staff-management",
+    "lint": "node ../../../scripts/portal-client.mjs lint staff-management",
+    "preview": "node ../../../scripts/portal-client.mjs preview staff-management"
+  }
+}

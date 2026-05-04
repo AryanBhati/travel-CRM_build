@@ -1,0 +1,10 @@
+{
+  "name": "crm-portal-task-management-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "PORT=4104 PORTAL_KEY=task-management PORTAL_NAME='Task Management Portal' PORTAL_SECTIONS='Task Management' node --watch src/index.js",
+    "start": "PORT=4104 PORTAL_KEY=task-management PORTAL_NAME='Task Management Portal' PORTAL_SECTIONS='Task Management' node src/index.js"
+  }
+}
